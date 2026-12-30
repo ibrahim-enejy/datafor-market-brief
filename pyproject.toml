@@ -1,0 +1,6 @@
+[project]
+name = "datafor-market-brief"
+version = "0.1.0"
+description = "Credit-accounted market brief CLI built on the official datafor.dev Python SDK."
+requires-python = ">=3.11"
+dependencies = ["datafor"]
